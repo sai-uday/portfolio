@@ -57,8 +57,7 @@ nav a{
 
 .hero-content{
     max-width:900px;
-
-    padding-top:120px;
+    padding-top:50px;
     padding-left:10%;
 }
 
@@ -628,4 +627,12 @@ html {
     width:90px;
     height:90px;
     object-fit:contain;
+}
+.projects,
+.certifications,
+.skills,
+.experience,
+.education,
+.contact{
+    padding:60px 10%;
 }
