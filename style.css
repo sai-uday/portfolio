@@ -55,35 +55,40 @@ nav a{
     text-decoration:none;
 }
 
-.hero-content{
-    max-width:900px;
-    padding-top:50px;
-    padding-left:10%;
-}
+
 
 .tag{
     color:#0fa3d1;
     margin-bottom:20px;
     font-weight:600;
 }
-
-.hero h1{
-    font-size:5rem;
-    line-height:1.1;
-    max-width:800px;
+.hero-content {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 100px 7% 60px;
 }
 
-.hero h1 span{
-    color:#0fa3d1;
+.hero h1 {
+    font-size: clamp(4rem, 7vw, 7rem);
+    line-height: 0.98;
+    max-width: 1200px;
+    margin: 0;
+    letter-spacing: -0.03em;
 }
 
-.description{
-    margin-top:30px;
-    color:#9bb5ca;
-    max-width:650px;
-    font-size:1.1rem;
-    line-height:1.8;
+.hero h1 span {
+    color: #0fa3d1;
 }
+
+.description {
+    max-width: 850px;
+    margin-top: 35px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+
 
 .buttons{
     display:flex;
